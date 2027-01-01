@@ -6,7 +6,9 @@ import streamlit as st
 def clean(name):
     return name.lower().replace(" ", "")
 
-st.title("QuoteGuard")
+st.set_page_config(page_title="QuoteGuard: Free Quotation Checker")
+st.title("QuoteGuard: Free Quotation Checker")
+st.write("Check quotations for wrong rates, wrong totals and unknown items.")
 
 prices = pd.read_csv("prices.csv").dropna(subset=["item"])
 rates = {clean(i): r for i, r in zip(prices["item"], prices["rate"])}
