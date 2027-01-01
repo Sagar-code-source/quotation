@@ -37,3 +37,6 @@ if file:
         st.warning(problem)
     if not problems:
         st.success("No problems found")
+
+st.divider()
+st.caption("Built by Patel ji")
