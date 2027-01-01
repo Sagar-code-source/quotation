@@ -19,4 +19,4 @@ All sample data is made up.
 Store results in SQLite and add smarter item matching.
 
 ## Live demo
-https://quotation-3baoyuac6ypc585xkxc4vu.streamlit.app
+https://quoteguard-sagar.streamlit.app
